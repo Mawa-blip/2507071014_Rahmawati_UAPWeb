@@ -1,4 +1,3 @@
-<?php?>
 <footer class="site-footer">
     <p>&copy; <?= date('Y') ?> <?= e(NAMA_EVENT) ?> &ndash; <?= e(PENYELENGGARA) ?>.</p>
     <p>

@@ -289,3 +289,10 @@ input:focus, select:focus { outline: 3px solid lightblue; border-color: var(--te
     .kotak-dashboard .kotak-ketentuan { width: 100%; }
     .kepala-dashboard { flex-direction: column; align-items: flex-start; }
 }
+
+#aturan-acara {
+    scroll-margin-top: 80px;
+    border: 1px solid #e0c98f;
+    border-left: 5px solid var(--amber);
+    box-shadow: 0 4px 14px rgba(10, 17, 40, 0.12);
+}
